@@ -1,5 +1,8 @@
 # Cryptbrew Homebrew tap
 
+![Cryptbrew](assets/cryptbrew-orb-256.jpg)
+
+
 Install [CryptBrew Lock](https://www.cryptbrew.com/lock/) with Homebrew:
 
 ```bash
