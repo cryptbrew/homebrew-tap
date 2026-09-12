@@ -4,6 +4,7 @@ Install [CryptBrew Lock](https://www.cryptbrew.com/lock/) with Homebrew:
 
 ```bash
 brew tap Corzine82/tap
+brew trust Corzine82/tap   # Homebrew 6+ third-party taps
 brew install --cask cryptbrew-lock
 ```
 
