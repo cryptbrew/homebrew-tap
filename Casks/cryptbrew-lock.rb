@@ -12,7 +12,7 @@ cask "cryptbrew-lock" do
     strategy :sparkle
   end
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
   depends_on arch: :arm64
 
   app "CryptbrewLock.app"
