@@ -1,10 +1,10 @@
 cask "cryptbrew-lock" do
-  version "1.0,7"
-  sha256 "bd9491ab0b080b5fb771d0a4265cdb631100a3ea4246a87c34936daeda54e352"
+  version "1.0,20"
+  sha256 "0756f28d576341cf1016a01487f52634133556d0f2b6918aa83713427ca2a052"
 
-  url "https://www.cryptbrew.com/lock/api/download/CryptbrewLock-#{version.csv.first}-b#{version.csv.second}.zip?src=homebrew"
+  url "https://www.cryptbrew.com/lock/downloads/CryptbrewLock-#{version.csv.first}-b#{version.csv.second}.zip"
   name "CryptBrew Lock"
-  desc "Mac menu-bar lock screen with optional photo-on-failed-auth alerts"
+  desc "Menu-bar lock screen with optional photo-on-failed-auth alerts"
   homepage "https://www.cryptbrew.com/lock/"
 
   livecheck do
@@ -12,15 +12,16 @@ cask "cryptbrew-lock" do
     strategy :sparkle
   end
 
-  depends_on macos: :big_sur
+  auto_updates true
   depends_on arch: :arm64
+  depends_on macos: :monterey
 
-  app "CryptbrewLock.app"
+  app "CryptBrew Lock.app"
 
   zap trash: [
-    "~/Library/Preferences/com.cryptbrew.lock.plist",
     "~/Library/Application Support/CryptbrewLock",
     "~/Library/Caches/com.cryptbrew.lock",
+    "~/Library/Preferences/com.cryptbrew.lock.plist",
   ]
 
   caveats <<~EOS
