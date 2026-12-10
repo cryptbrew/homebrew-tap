@@ -1,6 +1,6 @@
 cask "cryptbrew-lock" do
-  version "1.0,25"
-  sha256 "ad741a39ba488d95a6935921ac9373ba1392fe4c8f38987b75850b664b0aaa17"
+  version "1.0,26"
+  sha256 "99d7b2283179061b5ce4cf54a17b10a141de564ccc2f43a4974902e75706aee8"
 
   url "https://www.cryptbrew.com/lock/downloads/CryptbrewLock-#{version.csv.first}-b#{version.csv.second}.zip"
   name "CryptBrew Lock"
